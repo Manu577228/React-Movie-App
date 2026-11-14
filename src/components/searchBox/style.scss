@@ -1,0 +1,66 @@
+.heroBannerContent .searchBox {
+    position: relative;
+    width: 100%;
+}
+
+.heroBannerContent .searchBox .searchInput {
+    width: 100%;
+}
+
+.heroBannerContent .searchBox .searchInput input {
+    min-width: 0;
+}
+
+.heroBannerContent .searchBox .searchInput button:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+}
+
+.heroBannerContent .searchSuggestions {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 10;
+    list-style: none;
+    background: #fff;
+    color: #04152d;
+    border-radius: 12px;
+    box-shadow: 0 8px 28px #0008;
+    max-height: 310px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+.heroBannerContent .searchSuggestions button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: left;
+    background: transparent;
+    color: #04152d;
+    border: 0;
+    border-radius: 0;
+    padding: 13px 16px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.heroBannerContent .searchSuggestions button:hover,
+.heroBannerContent .searchSuggestions button.active {
+    background: #e6f1fb;
+}
+
+.heroBannerContent .searchSuggestions small {
+    color: #546477;
+    white-space: nowrap;
+}
+
+.heroBannerContent .searchBusy {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    color: white;
+}

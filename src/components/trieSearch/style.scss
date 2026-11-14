@@ -1,0 +1,75 @@
+
+.trieSearch {
+  position: relative;
+  width: 100%;
+  z-index: 10;
+
+  .trieSuggestions {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 100%;
+    max-height: 380px;
+    overflow-y: auto;
+    background: #10243b;
+    border: 1px solid #35516d;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    text-align: left;
+    z-index: 100;
+  }
+
+  .trieSuggestion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    cursor: pointer;
+    border-bottom: 1px solid #29405b;
+    color: white;
+    transition: background 0.15s ease;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &:hover,
+    &.active {
+      background: #24527d;
+    }
+
+    img {
+      width: 44px;
+      height: 66px;
+      flex-shrink: 0;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .suggestionInfo {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+
+      strong {
+        font-size: 14px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+      }
+
+      span {
+        font-size: 12px;
+        color: #bdcddd;
+      }
+    }
+  }
+
+  .suggestionStatus {
+    margin: 0;
+    padding: 14px;
+    color: #bdcddd;
+    font-size: 13px;
+    text-align: center;
+  }
+}
